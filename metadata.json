@@ -1,0 +1,9 @@
+{
+  "name": "Santiago OS",
+  "description": "A personal operating system designed for Paulo de Tarso Alves Santiago, focusing on focus management, narrative reconstruction, and strategic AI mentoring to transform potential into reality.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ]
+}
